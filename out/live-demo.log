@@ -1,0 +1,65 @@
+[2026-11-30 07:22:27 UTC] === Arisan Gno LIVE demo (Onyx testnet) ===
+[2026-11-30 07:22:27 UTC] realm: gno.land/r/g1mcnlh8epazfa2ryf76r8uv9an8a6exp5phl43a/arisan
+[2026-11-30 07:22:27 UTC] chain: onyx-1, rpc https://rpc.onyx.testnets.gno.land:18443
+[2026-11-30 07:22:27 UTC] bind-mounted /etc/hosts: rpc.onyx.testnets.gno.land -> 127.0.0.1 (relay)
+[2026-11-30 07:22:28 UTC] Onyx RPC reachable, latest height 1519014
+[2026-11-30 07:22:28 UTC] alice(deployer)=g1mcnlh8epazfa2ryf76r8uv9an8a6exp5phl43a
+[2026-11-30 07:22:29 UTC] bob=g1puzg7ewjum0c2cr6ft7hrrq50xpdyyvh4p42gr
+[2026-11-30 07:22:29 UTC] carol=g1nvg7rarq93kwxncl9ynnkyszeqcxxpzewhaces
+[2026-11-30 07:22:29 UTC] deployer balance: 25786996 ugnot
+[2026-11-30 07:22:30 UTC] funding g1puzg7ewjum0c2cr6ft7hrrq50xpdyyvh4p42gr (? ugnot) with 8 GNOT from deployer...
+OK!
+TX HASH:    YdJTshNB8MqdWSn67chjKq3ds86Eh/sx2V6BN+8myXk=
+[2026-11-30 07:22:33 UTC] g1puzg7ewjum0c2cr6ft7hrrq50xpdyyvh4p42gr balance after funding: 8000000 ugnot
+[2026-11-30 07:22:33 UTC] funding g1nvg7rarq93kwxncl9ynnkyszeqcxxpzewhaces (? ugnot) with 8 GNOT from deployer...
+OK!
+TX HASH:    Vcyl59GbpZ1BwZD6ZW7mL4f2B6UfAMVYrBEea0/vuUY=
+[2026-11-30 07:22:36 UTC] g1nvg7rarq93kwxncl9ynnkyszeqcxxpzewhaces balance after funding: 8000000 ugnot
+[2026-11-30 07:22:37 UTC] realm already deployed (CircleCount: data: (1 int))
+[2026-11-30 07:22:37 UTC] --- creating circle: 'Arisan Demo', contribution 1000000 ugnot (1 GNOT), 3 members, 60s rounds
+[2026-11-30 07:22:42 UTC] circle id: 2
+[2026-11-30 07:22:42 UTC] alice is member #0 (creator) and receives the first pot
+[2026-11-30 07:22:42 UTC] --- joins: bob, carol (circle auto-starts at 3 members)
+OK!
+OK!
+[2026-11-30 07:22:49 UTC] status: data: ("Active" string)
+[2026-11-30 07:22:49 UTC] === ROUND 1: everyone contributes ===
+OK!
+OK!
+OK!
+OK!
+[2026-11-30 07:23:03 UTC] round 1 recipient: data: ("g1mcnlh8epazfa2ryf76r8uv9an8a6exp5phl43a" .uverse.address)
+[2026-11-30 07:23:03 UTC] round 1 payout:    data: (3000000 int64) ugnot
+[2026-11-30 07:23:04 UTC] current round: data: (2 int)
+[2026-11-30 07:23:04 UTC] === ROUND 2: bob MISSES his contribution ===
+OK!
+OK!
+[2026-11-30 07:23:12 UTC] (bob does not contribute this round)
+[2026-11-30 07:23:12 UTC] waiting 65s for the round-2 deadline so the missed turn can be skipped...
+OK!
+[2026-11-30 07:24:23 UTC] round 2 recipient: data: ("g1nvg7rarq93kwxncl9ynnkyszeqcxxpzewhaces" .uverse.address)
+[2026-11-30 07:24:24 UTC] round 2 payout:    data: (2000000 int64) ugnot
+[2026-11-30 07:24:24 UTC] bob missed rounds: data: (1 int)
+[2026-11-30 07:24:25 UTC] current round: data: (3 int)
+[2026-11-30 07:24:25 UTC] === ROUND 3: everyone contributes (final) ===
+OK!
+OK!
+OK!
+OK!
+[2026-11-30 07:24:42 UTC] round 3 recipient: data: ("g1nvg7rarq93kwxncl9ynnkyszeqcxxpzewhaces" .uverse.address)
+[2026-11-30 07:24:43 UTC] round 3 payout:    data: (3000000 int64) ugnot
+[2026-11-30 07:24:44 UTC] === FINAL STATE (circle 2) ===
+[2026-11-30 07:24:44 UTC] status:        Finished
+[2026-11-30 07:24:44 UTC] total paid out: 8000000 ugnot (8 GNOT)
+[2026-11-30 07:24:44 UTC] realm balance:  0 ugnot
+[2026-11-30 07:24:44 UTC] alice balance:  8723388 ugnot
+[2026-11-30 07:24:45 UTC] bob balance:    5657497 ugnot
+[2026-11-30 07:24:45 UTC] carol balance:  9466395 ugnot
+[2026-11-30 07:24:45 UTC] ASSERT OK   status = Finished
+[2026-11-30 07:24:45 UTC] ASSERT OK   total paid out (ugnot) = 8000000
+[2026-11-30 07:24:45 UTC] ASSERT OK   realm balance (ugnot) = 0
+[2026-11-30 07:24:45 UTC] gnoweb: https://onyx.testnets.gno.land/r/g1mcnlh8epazfa2ryf76r8uv9an8a6exp5phl43a/arisan
+[2026-11-30 07:24:46 UTC]   render contains: Arisan Demo (x2)
+[2026-11-30 07:24:46 UTC]   render contains: Finished (x1)
+[2026-11-30 07:24:46 UTC] === LIVE DEMO GREEN: circle 2 Finished, 8 GNOT paid out, realm balance 0 ===
+[2026-11-30 07:24:46 UTC] transcript: /home/hatch/workspace/gnome-tavern/out/live-demo.log

@@ -1,0 +1,67 @@
+[2026-11-30 06:42:01 UTC] === Arisan Gno local demo ===
+[2026-11-30 06:42:01 UTC] realm: gno.land/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/arisan
+[2026-11-30 06:42:01 UTC] chain: local gnoland (dev), rpc 127.0.0.1:26657
+[2026-11-30 06:42:01 UTC] starting local gnoland node (genesis replay takes ~1-2 min on first run)...
+[2026-11-30 06:43:05 UTC] node up at height 1
+[2026-11-30 06:43:06 UTC] alice=g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5
+[2026-11-30 06:43:06 UTC] bob=g1yvprrafzyxv7c3mvd9jsr6rcu4gpcp6mqlcdv9
+[2026-11-30 06:43:06 UTC] carol=g1m698u7dmz02wmcpp3unevmpuzaj5yuq7amqqm9
+[2026-11-30 06:43:07 UTC] funding g1yvprrafzyxv7c3mvd9jsr6rcu4gpcp6mqlcdv9 (? ugnot) with 100 GNOT from alice...
+OK!
+TX HASH:    KLZr4FBordlfSBLlt/v3yYBcRiR4IDpSc9sjo2zjuEQ=
+[2026-11-30 06:43:13 UTC] g1yvprrafzyxv7c3mvd9jsr6rcu4gpcp6mqlcdv9 balance after funding: 100000000 ugnot
+[2026-11-30 06:43:13 UTC] funding g1m698u7dmz02wmcpp3unevmpuzaj5yuq7amqqm9 (? ugnot) with 100 GNOT from alice...
+OK!
+TX HASH:    vJIeIvQ97SPLCFkKpQ0uIuIpMOa0cUI+lsWIBv6lEOQ=
+[2026-11-30 06:43:19 UTC] g1m698u7dmz02wmcpp3unevmpuzaj5yuq7amqqm9 balance after funding: 100000000 ugnot
+[2026-11-30 06:43:19 UTC] deploying realm gno.land/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/arisan...
+OK!
+TX HASH:    yEgdwKkAutCSvhhOOlLj0tcz8MYgb7rR7yjggNYyy4M=
+PKGPATH:    gno.land/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/arisan
+[2026-11-30 06:43:24 UTC] --- creating circle: 'Arisan Demo', contribution 1000000 ugnot (1 GNOT), 3 members, 60s rounds
+[2026-11-30 06:43:29 UTC] circle id: 1
+[2026-11-30 06:43:29 UTC] alice is member #0 (creator) and receives the first pot
+[2026-11-30 06:43:29 UTC] --- joins: bob, carol (circle auto-starts at 3 members)
+OK!
+OK!
+[2026-11-30 06:43:40 UTC] status: data: ("Active" string)
+[2026-11-30 06:43:40 UTC] === ROUND 1: everyone contributes ===
+OK!
+OK!
+OK!
+OK!
+[2026-11-30 06:44:01 UTC] round 1 recipient: data: ("g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5" .uverse.address)
+[2026-11-30 06:44:02 UTC] round 1 payout:    data: (3000000 int64) ugnot
+[2026-11-30 06:44:02 UTC] current round: data: (2 int)
+[2026-11-30 06:44:02 UTC] === ROUND 2: bob MISSES his contribution ===
+OK!
+OK!
+[2026-11-30 06:44:12 UTC] (bob does not contribute this round)
+[2026-11-30 06:44:12 UTC] waiting 65s for the round-2 deadline so the missed turn can be skipped...
+OK!
+[2026-11-30 06:45:22 UTC] round 2 recipient: data: ("g1m698u7dmz02wmcpp3unevmpuzaj5yuq7amqqm9" .uverse.address)
+[2026-11-30 06:45:22 UTC] round 2 payout:    data: (2000000 int64) ugnot
+[2026-11-30 06:45:22 UTC] bob missed rounds: 
+[2026-11-30 06:45:23 UTC] current round: data: (3 int)
+[2026-11-30 06:45:23 UTC] === ROUND 3: everyone contributes (final) ===
+OK!
+OK!
+OK!
+OK!
+[2026-11-30 06:45:43 UTC] round 3 recipient: data: ("g1m698u7dmz02wmcpp3unevmpuzaj5yuq7amqqm9" .uverse.address)
+[2026-11-30 06:45:44 UTC] round 3 payout:    data: (3000000 int64) ugnot
+[2026-11-30 06:45:44 UTC] === FINAL STATE (circle 1) ===
+[2026-11-30 06:45:44 UTC] status:        Finished
+[2026-11-30 06:45:44 UTC] total paid out: 8000000 ugnot (8 GNOT)
+[2026-11-30 06:45:44 UTC] realm balance:  0 ugnot
+[2026-11-30 06:45:44 UTC] alice balance:  9999784093591 ugnot
+[2026-11-30 06:45:45 UTC] bob balance:    94957497 ugnot
+[2026-11-30 06:45:45 UTC] carol balance:  96966395 ugnot
+[2026-11-30 06:45:45 UTC] ASSERT OK   status = Finished
+[2026-11-30 06:45:45 UTC] ASSERT OK   total paid out (ugnot) = 8000000
+[2026-11-30 06:45:45 UTC] ASSERT OK   realm balance (ugnot) = 0
+[2026-11-30 06:45:49 UTC] gnoweb render: http://127.0.0.1:8888/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/arisan
+[2026-11-30 06:45:49 UTC]   render contains: Arisan Demo (x1)
+[2026-11-30 06:45:49 UTC]   render contains: Finished (x1)
+[2026-11-30 06:45:49 UTC] === DEMO GREEN: circle 1 Finished, 8 GNOT paid out, realm balance 0 ===
+[2026-11-30 06:45:49 UTC] transcript: /home/hatch/workspace/gnome-tavern/out/local-demo.log
